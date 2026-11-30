@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas Consulting | Insights, case studies and strategy (Demo)</title>
+<meta name="description" content="Homepage mockup for a consulting practice focused on thought leadership: articles, case studies and video.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14213d;--accent:#c8963e;--soft:#f5f3ee;--line:#e4e0d6}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:.78rem;padding:6px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:5}
+.logo{font-family:Fraunces,serif;font-size:1.45rem;font-weight:700}.logo b{color:var(--accent)}
+nav a{margin-left:28px;font-weight:500;font-size:.95rem}nav a:hover{color:var(--accent)}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;transition:.2s}.btn-p{background:var(--ink);color:#fff}.btn-p:hover{background:var(--accent)}
+.btn-o{border:1.5px solid var(--ink)}.btn-o:hover{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:80px 6%;background:var(--soft)}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+h1{font-family:Fraunces,serif;font-size:clamp(2.1rem,4.3vw,3.4rem);line-height:1.13;margin-bottom:18px}
+.hero p{font-size:1.1rem;opacity:.85;max-width:540px;margin-bottom:28px}.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 60px rgba(20,33,61,.15)}
+.stats{display:flex;gap:36px;margin-top:36px}.stats strong{font-family:Fraunces,serif;font-size:1.8rem;display:block}.stats span{font-size:.85rem;opacity:.7}
+section{padding:80px 6%}.head{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px;gap:20px;flex-wrap:wrap}
+h2{font-family:Fraunces,serif;font-size:clamp(1.7rem,3vw,2.3rem)}
+.posts{display:grid;grid-template-columns:2fr 1fr 1fr;gap:26px}
+.post img{border-radius:8px;aspect-ratio:16/10;object-fit:cover;margin-bottom:14px}.post .cat{font-size:.75rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.1em}
+.post h3{font-family:Fraunces,serif;font-size:1.2rem;margin:6px 0}.post.big h3{font-size:1.6rem}.post p{font-size:.93rem;opacity:.75}
+.post:hover h3{color:var(--accent)}
+.cases{background:var(--ink);color:#fff}.cases .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.case{border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:28px}.case strong{font-family:Fraunces,serif;font-size:2.2rem;color:var(--accent);display:block}
+.video{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.vbox{position:relative;border-radius:10px;overflow:hidden}.vbox img{aspect-ratio:16/9;object-fit:cover}
+.play{position:absolute;inset:0;margin:auto;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.news{background:var(--soft);text-align:center}.news form{display:flex;gap:10px;max-width:480px;margin:22px auto 0}.news input{flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:6px;font:inherit}
+footer{padding:30px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.88rem;opacity:.75}
+@media(max-width:900px){.hero,.video{grid-template-columns:1fr}.hero img{max-height:420px;width:100%}.posts{grid-template-columns:1fr 1fr}.post.big{grid-column:1/-1}.cases .grid{grid-template-columns:1fr}nav{display:none}}
+@media(max-width:560px){.posts{grid-template-columns:1fr}.stats{gap:22px}.news form{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="demo">Demo / mockup for the proposal. Sample name, text and images.</div>
+<header><a class="logo" href="#">Atlas<b>.</b>Consulting</a>
+<nav><a href="#insights">Insights</a><a href="#cases">Case studies</a><a href="#media">Media</a><a href="#contact">About</a></nav>
+<a class="btn btn-p" href="#contact">Book a call</a></header>
+<div class="hero"><div>
+<p class="eyebrow">Strategy &amp; operations advisory</p>
+<h1>Ideas that move businesses forward, backed by real results</h1>
+<p>Practical thinking on growth, operations and leadership, plus the case studies behind it. Read the latest insights or talk to us about your next challenge.</p>
+<div class="ctas"><a class="btn btn-p" href="#insights">Read the insights</a><a class="btn btn-o" href="#contact">Work with us</a></div>
+<div class="stats"><div><strong>15+</strong><span>years advising</span></div><div><strong>120</strong><span>projects delivered</span></div><div><strong>40</strong><span>articles published</span></div></div>
+</div><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=75" alt="Consultant portrait"></div>
+<section id="insights"><div class="head"><div><p class="eyebrow">Latest insights</p><h2>Thought leadership</h2></div><a class="btn btn-o" href="#">All articles</a></div>
+<div class="posts">
+<a class="post big" href="#"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=70" alt="Team workshop" loading="lazy"><span class="cat">Strategy</span><h3>Five questions to ask before you scale your operations</h3><p>A simple framework we use with every client before investing in growth.</p></a>
+<a class="post" href="#"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=70" alt="Analytics dashboard" loading="lazy"><span class="cat">Data</span><h3>KPIs that actually matter for small firms</h3><p>6 min read</p></a>
+<a class="post" href="#"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=70" alt="Leadership meeting" loading="lazy"><span class="cat">Leadership</span><h3>Leading change without losing your team</h3><p>8 min read</p></a>
+</div></section>
+<section class="cases" id="cases"><div class="head"><div><p class="eyebrow">Case studies</p><h2>Results our clients can measure</h2></div></div>
+<div class="grid">
+<div class="case"><strong>+32%</strong><p>Revenue growth in 12 months for a regional distributor after a pricing review.</p></div>
+<div class="case"><strong>-18%</strong><p>Operating costs for a services firm through process redesign.</p></div>
+<div class="case"><strong>3x</strong><p>Faster onboarding for a growing SaaS team with a new playbook.</p></div>
+</div></section>
+<section id="media"><div class="video"><div class="vbox"><img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=70" alt="Talk on stage" loading="lazy"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="#14213d"><path d="M8 5v14l11-7z"/></svg></span></div>
+<div><p class="eyebrow">Media</p><h2>Talks, interviews and short videos</h2><p style="margin:14px 0 22px;opacity:.8">A flexible media area for videos and photo posts, updated from the same dashboard as the blog.</p><a class="btn btn-o" href="#">Watch more</a></div></div></section>
+<section class="news" id="contact"><h2>Get new insights by email</h2><p style="opacity:.8">One practical article a month. No spam.</p><form onsubmit="return false"><input type="email" placeholder="Your email" aria-label="Email"><button class="btn btn-p" style="border:0;cursor:pointer">Subscribe</button></form></section>
+<footer><span>Atlas Consulting · Sample homepage mockup, not a real company</span><span>LinkedIn · YouTube · Contact</span></footer>
+</body></html>
