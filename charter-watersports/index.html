@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Coast Charters | Boat trips and watersports (Demo)</title>
+<meta name="description" content="Demo homepage for a charter and watersports business: trips, gallery, products and a simple enquiry form.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10232b;--muted:#4d616a;--sand:#f4efe6;--card:#fff;--line:#e4ddd0;--sea:#1a6b74;--sea2:#0e4a52;--foam:#e8f3f2;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.demo{background:var(--ink);color:#fff;text-align:center;font-size:.78rem;padding:7px 12px;letter-spacing:.02em}
+header{position:sticky;top:0;background:rgba(244,239,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.45rem}
+.logo span{color:var(--sea)}
+.nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s;border:0;cursor:pointer}
+.btn-sea{background:var(--sea);color:#fff}.btn-sea:hover{background:var(--sea2)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(37,211,102,.35)}
+.btn-line{border:1.5px solid var(--ink);background:transparent}.btn-line:hover{background:var(--ink);color:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 0 64px}
+.tag{display:inline-block;background:var(--foam);color:var(--sea2);font-weight:600;font-size:.78rem;padding:6px 12px;border-radius:999px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,5vw,3.9rem);line-height:1.08;margin:16px 0 18px;font-weight:700}
+.lead{font-size:1.12rem;color:var(--muted);max-width:540px}
+.cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-art img{aspect-ratio:4/5;border-radius:28px 28px 8px 8px;box-shadow:0 30px 60px -28px rgba(16,35,43,.45)}
+.chip{position:absolute;left:-12px;bottom:28px;background:#fff;padding:12px 16px;border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.12);font-size:.88rem;font-weight:600}
+.chip small{display:block;font-weight:400;color:var(--muted)}
+section{padding:72px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 40px}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3.4vw,2.6rem);line-height:1.15;margin-bottom:10px}
+.head p,.muted{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px -24px rgba(16,35,43,.35)}
+.card .ph{aspect-ratio:4/3}
+.card div.t{padding:18px 20px 22px}
+.card h3{font-size:1.15rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.94rem}
+.gallery{background:var(--foam)}
+.mosaic{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:180px 180px;gap:12px}
+.mosaic .ph:first-child{grid-row:1/3}
+.mosaic .ph{border-radius:16px;overflow:hidden}
+.note{font-size:.9rem;color:var(--muted);text-align:center;margin-top:18px}
+.products{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.access{background:var(--ink);color:#fff;border-radius:28px;padding:48px}
+.access p{color:#c5d2d6;max-width:640px;margin:10px 0 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:48px}
+form{display:grid;gap:12px}
+input,textarea,select{width:100%;padding:13px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;background:var(--sand)}
+textarea{min-height:110px;resize:vertical}
+footer{padding:32px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2);z-index:30}
+@media(max-width:900px){
+  .hero,.products,.contact{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .nav ul{display:none}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .mosaic .ph:first-child{grid-row:auto;grid-column:1/3;min-height:220px}
+  .hero-art{max-width:460px;margin:0 auto}
+  .chip{left:10px}
+  .contact,.access{padding:32px 22px}
+}
+@media(max-width:600px){
+  .grid3{grid-template-columns:1fr}
+  .hero{padding-top:40px}
+  .mosaic{grid-template-columns:1fr}
+  .mosaic .ph:first-child{grid-column:auto}
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo / boceto para la propuesta. Nombre, textos e imágenes de ejemplo. No es un sitio real.</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">Open Coast <span>Charters</span></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#access">Access</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-wa" href="#contact">WhatsApp</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero" id="home">
+    <div>
+      <span class="tag">Charters and watersports</span>
+      <h1>Clear days on the water, booked in a few taps.</h1>
+      <p class="lead">Private boat trips, snorkel outings and watersports with a simple, fast website. Enquire from your phone or message us on WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-sea" href="#contact">Request a date</a>
+        <a class="btn btn-line" href="#services">View services</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=1200&q=75" alt="Motor yacht on clear water" width="800" height="1000">
+      <div class="chip">Morning and sunset trips<small>Small groups, skipper included</small></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="head">
+      <h2>What you can book</h2>
+      <p>A short, clear list of trips and activities. Easy to edit later from the site dashboard.</p>
+    </div>
+    <div class="grid3">
+      <article class="card">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=70" alt="Snorkelling in turquoise water" loading="lazy" width="800" height="600"></div>
+        <div class="t"><h3>Private charters</h3><p>Half-day or full-day trips along the coast, with a skipper and time to swim.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1559827291-72ee739d0d9a?auto=format&fit=crop&w=800&q=70" alt="Coastal cove from the water" loading="lazy" width="800" height="600"></div>
+        <div class="t"><h3>Snorkel and swim stops</h3><p>Calm coves and guided stops, suitable for first-timers and mixed groups.</p></div>
+      </article>
+      <article class="card">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="Paddleboard on a calm sea" loading="lazy" width="800" height="600"></div>
+        <div class="t"><h3>Watersports</h3><p>Paddle, kayak and other short sessions you can add to a trip or book on their own.</p></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <h2>Gallery</h2>
+      <p>Swap photos from your phone in a few seconds. Images are compressed and can include alt text for search.</p>
+    </div>
+    <div class="mosaic">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70" alt="Sandy beach and turquoise sea" loading="lazy" width="1200" height="800"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1471922694854-ff1b63b51dfd?auto=format&fit=crop&w=700&q=70" alt="Sea horizon at dusk" loading="lazy" width="700" height="500"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1484291470158-b8f8d608850d?auto=format&fit=crop&w=700&q=70" alt="White boat on the sea" loading="lazy" width="700" height="500"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1468413253725-0d5181091126?auto=format&fit=crop&w=700&q=70" alt="People enjoying a boat trip" loading="lazy" width="700" height="500"></div>
+      <div class="ph"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=70" alt="Wave breaking near the shore" loading="lazy" width="700" height="500"></div>
+    </div>
+    <p class="note">Demo gallery with stock photos. Your final site would use your own pictures.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="products" id="products">
+    <div>
+      <h2>Simple products</h2>
+      <p class="muted">A small catalogue for extras such as rental gear, gift vouchers or trip add-ons, without a heavy online shop.</p>
+      <div class="grid3" style="margin-top:28px;grid-template-columns:1fr 1fr">
+        <div class="card"><div class="t"><h3>Gift vouchers</h3><p>A digital voucher for a sunrise or sunset trip.</p></div></div>
+        <div class="card"><div class="t"><h3>Gear add-ons</h3><p>Snorkel sets or paddle hire added to a booking.</p></div></div>
+      </div>
+    </div>
+    <div class="access" id="access">
+      <h2>Access statement</h2>
+      <p>A clear page for boarding, mobility notes and what to expect on the day, so guests can plan with confidence. The live site would have a dedicated page, easy to update.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="contact" id="contact">
+      <div>
+        <h2>Ask for a date</h2>
+        <p class="muted">The form sends enquiries to your inbox. A floating WhatsApp button stays visible on mobile for quick chats.</p>
+        <p class="muted" style="margin-top:16px">Open Coast Charters is a placeholder name for this mockup. About, Services, Gallery, Products and Access would be full pages on the WordPress site.</p>
+      </div>
+      <form action="#" method="get" onsubmit="return false">
+        <input type="text" name="name" placeholder="Name" aria-label="Name">
+        <input type="email" name="email" placeholder="Email" aria-label="Email">
+        <input type="tel" name="phone" placeholder="Phone or WhatsApp" aria-label="Phone">
+        <textarea name="message" placeholder="Preferred date, group size and activity" aria-label="Message"></textarea>
+        <button class="btn btn-sea" type="submit">Send enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Open Coast Charters · Demo / boceto para la propuesta</span>
+    <span>Placeholder brand, texts and photos</span>
+  </div>
+</footer>
+<a class="float" href="#contact" aria-label="WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+</body>
+</html>
