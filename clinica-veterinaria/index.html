@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clínica Veterinaria Huellitas | Veterinario en [Tu ciudad] · Citas y urgencias</title>
+<meta name="description" content="Clínica veterinaria para perros, gatos y exóticos en [Tu ciudad]: consultas, vacunas, cirugía, diagnóstico por imagen y urgencias. Pide cita online o llámanos.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VeterinaryCare","name":"Clínica Veterinaria Huellitas (demo)","telephone":"+34-600000000","areaServed":"Tu ciudad"}</script>
+<style>
+:root{--green:#0e9f7e;--dark:#12343b;--coral:#ff7a59;--light:#eff8f5;--muted:#5c6f73;--line:#d7ebe5}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--dark);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.badge{position:fixed;bottom:84px;left:12px;background:rgba(18,52,59,.85);color:#fff;font-size:12px;padding:5px 9px;border-radius:4px;z-index:60}
+.topbar{background:var(--coral);color:#fff;font-size:14px;text-align:center;padding:7px 10px;font-weight:700}
+.topbar a{text-decoration:underline}
+header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.06);position:sticky;top:0;z-index:40}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-weight:800;font-size:20px;color:var(--green);display:flex;align-items:center;gap:8px}
+.logo small{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1}
+nav a{margin:0 12px;font-size:15px;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;padding:11px 18px;border-radius:99px;white-space:nowrap}
+.btn.out{background:transparent;border:2px solid currentColor}
+.hero{background:linear-gradient(180deg,var(--light),#fff);padding:64px 0 70px}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-block;background:#d9f2ea;color:var(--green);padding:5px 12px;border-radius:99px;font-size:13px;font-weight:800;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.12;font-weight:800}
+.hero h1 span{color:var(--green)}
+.hero p{font-size:19px;color:var(--muted);margin:16px 0 28px;max-width:540px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.big{font-size:18px;padding:15px 26px;box-shadow:0 8px 22px rgba(14,159,126,.3)}
+.ctas .out{color:var(--dark);box-shadow:none}
+.hstats{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap;font-size:15px;color:var(--muted)}
+.hstats b{display:block;font-size:22px;color:var(--dark)}
+.himg{position:relative}
+.himg img{border-radius:28px;aspect-ratio:4/3.8;max-height:520px;object-fit:cover;width:100%;box-shadow:0 24px 50px rgba(18,52,59,.18)}
+.float-card{position:absolute;left:-18px;bottom:24px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 12px 30px rgba(0,0,0,.12);font-size:14px}
+.float-card b{color:var(--coral);display:block;font-size:16px}
+section{padding:72px 0}
+h2{font-size:clamp(26px,3vw,36px);font-weight:800;margin-bottom:10px;line-height:1.2}
+.lead{color:var(--muted);max-width:640px;margin-bottom:38px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(18,52,59,.08)}
+.ic{width:50px;height:50px;border-radius:14px;background:var(--light);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ic svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.alt{background:var(--light)}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.split img{border-radius:24px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.list li{background:#fff;border-radius:12px;padding:14px 16px;font-weight:600;border:1px solid var(--line)}
+.list li:before{content:"✓";color:var(--green);font-weight:800;margin-right:8px}
+.esp{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.esp div{border-radius:16px;padding:22px;background:linear-gradient(140deg,#fff,var(--light));border:1px solid var(--line)}
+.esp h3{font-size:17px;margin-bottom:4px}
+.esp p{color:var(--muted);font-size:14px}
+.urg{background:var(--dark);color:#fff;border-radius:24px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.urg h2{color:#fff}
+.urg p{color:#bcd6d2;max-width:560px}
+.urg .btn{background:var(--coral);font-size:19px;padding:15px 26px}
+.hgrid2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+th{font-weight:700}
+td{color:var(--muted)}
+tr:last-child td,tr:last-child th{border-bottom:0}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px}
+.contact-box p{margin:8px 0;color:var(--muted)}
+.contact-box b{color:var(--dark)}
+.map{margin-top:16px;height:200px;border-radius:14px;background:repeating-linear-gradient(45deg,#e3f1ec 0 14px,#d6ebe4 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700;text-align:center;padding:10px}
+footer{background:#0c262b;color:#90aeb0;font-size:14px;padding:28px 0 90px}
+.mbar{display:none;position:fixed;left:10px;right:10px;bottom:10px;z-index:70;gap:10px}
+.mbar a{flex:1;text-align:center;font-weight:800;padding:14px;border-radius:12px;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(max-width:900px){.himg img{aspect-ratio:4/3}.split img{aspect-ratio:16/10}nav{display:none}.hgrid,.split,.hgrid2{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.esp{grid-template-columns:1fr 1fr}.mbar{display:flex}.float-card{left:12px}header .btn{padding:9px 14px;font-size:14px}.hero{padding:40px 0 50px}}
+@media(max-width:560px){.cards,.esp,.list{grid-template-columns:1fr}.urg{padding:28px}}
+</style>
+</head>
+<body>
+<div class="badge">Demo / boceto para la propuesta</div>
+<div class="topbar">Urgencias veterinarias 24 h: <a href="tel:+34600000000">600 000 000</a> (teléfono de ejemplo)</div>
+<header><div class="wrap">
+<a class="logo" href="#"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><g fill="#0e9f7e"><ellipse cx="6" cy="9" rx="2" ry="2.6"/><ellipse cx="10" cy="5.5" rx="2" ry="2.6"/><ellipse cx="14" cy="5.5" rx="2" ry="2.6"/><ellipse cx="18" cy="9" rx="2" ry="2.6"/><path d="M12 11c-3 0-6 4-6 6.5 0 2 1.6 2.8 3 2.5 1.2-.3 2-.8 3-.8s1.8.5 3 .8c1.4.3 3-.5 3-2.5C18 15 15 11 12 11z"/></g></svg><span><small>Clínica Veterinaria</small>Huellitas</span></a>
+<nav aria-label="Principal"><a href="#consultas">Consultas</a><a href="#tratamientos">Tratamientos</a><a href="#especialidades">Especialidades</a><a href="#horarios">Horarios</a><a href="#contacto">Contacto</a></nav>
+<a class="btn" href="#contacto">Pedir cita</a>
+</div></header>
+
+<main>
+<section class="hero" aria-labelledby="h1"><div class="wrap hgrid">
+<div>
+<span class="pill">Veterinarios en [Tu ciudad]</span>
+<h1 id="h1">Cuidamos de tu mascota <span>como parte de la familia</span></h1>
+<p>Consultas, vacunas, cirugía y diagnóstico para perros, gatos y exóticos. Atención cercana, sin prisas y con urgencias 24 horas.</p>
+<div class="ctas"><a class="btn big" href="#contacto">Pedir cita</a><a class="btn out big" href="tel:+34600000000">Llamar: 600 000 000</a></div>
+<div class="hstats"><span><b>+15 años</b>de experiencia</span><span><b>4,9 ★</b>valoraciones</span><span><b>24 h</b>urgencias</span></div>
+</div>
+<div class="himg">
+<img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?auto=format&fit=crop&w=900&q=70" alt="Veterinaria acariciando a un gato atigrado durante una revisión" width="900" height="945">
+<div class="float-card"><b>Primera consulta</b>Revisión completa y plan de salud</div>
+</div>
+</div></section>
+
+<section id="consultas" aria-labelledby="t-cons"><div class="wrap">
+<h2 id="t-cons">Consultas</h2>
+<p class="lead">Medicina preventiva y general para que tu mascota esté sana en cada etapa de su vida.</p>
+<div class="cards">
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 12 0V4a2 2 0 0 0-2-2h-1"/><path d="M8 15v1a6 6 0 0 0 12 0v-4"/><circle cx="20" cy="10" r="2"/></svg></div><h3>Medicina general</h3><p>Revisiones, diagnóstico y seguimiento de cualquier problema de salud.</p></article>
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 2 4 4M17 7l3-3M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5M9 11l4 4M5 19l-3 3M14 4l6 6"/></svg></div><h3>Vacunación y desparasitación</h3><p>Calendario vacunal, pasaporte europeo y protección frente a parásitos.</p></article>
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><h3>Planes de salud</h3><p>Cuota mensual con revisiones, vacunas y descuentos incluidos.</p></article>
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c5 0 8-3 8-8 0-4-3-7-4-9-1 2-2 3-4 3S9 7 8 5c-1 2-4 5-4 9 0 5 3 8 8 8z"/></svg></div><h3>Cachorros y gatitos</h3><p>Primera visita, microchip, nutrición y consejos de educación.</p></article>
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></div><h3>Mascotas senior</h3><p>Chequeos geriátricos, control del dolor y calidad de vida.</p></article>
+<article class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Análisis y chequeos</h3><p>Laboratorio propio con resultados de sangre y orina en el día.</p></article>
+</div></div></section>
+
+<section class="alt" id="tratamientos" aria-labelledby="t-trat"><div class="wrap split">
+<img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?auto=format&fit=crop&w=900&q=70" alt="Cachorro de golden retriever corriendo por el césped al atardecer" loading="lazy" width="900" height="765">
+<div>
+<h2 id="t-trat">Tratamientos</h2>
+<p class="lead">Instalaciones equipadas para resolver la mayoría de casos sin salir de la clínica.</p>
+<ul class="list">
+<li>Cirugía general y esterilización</li><li>Odontología y limpieza dental</li><li>Radiografía digital</li><li>Ecografía</li><li>Hospitalización</li><li>Fluidoterapia</li><li>Control del dolor</li><li>Nutrición y dietas</li>
+</ul>
+</div></div></section>
+
+<section id="especialidades" aria-labelledby="t-esp"><div class="wrap">
+<h2 id="t-esp">Especialidades</h2>
+<p class="lead">Veterinarios con formación específica para casos que necesitan una mirada experta.</p>
+<div class="esp">
+<div><h3>Dermatología</h3><p>Alergias, picores y problemas de piel y oídos.</p></div>
+<div><h3>Traumatología</h3><p>Cojeras, fracturas y problemas articulares.</p></div>
+<div><h3>Cardiología</h3><p>Soplos, ecocardiografía y seguimiento.</p></div>
+<div><h3>Animales exóticos</h3><p>Conejos, hurones, aves y pequeños mamíferos.</p></div>
+<div><h3>Oftalmología</h3><p>Revisión ocular y tratamiento de lesiones.</p></div>
+<div><h3>Medicina felina</h3><p>Consulta adaptada para reducir el estrés del gato.</p></div>
+<div><h3>Etología</h3><p>Ayuda con problemas de comportamiento.</p></div>
+<div><h3>Oncología</h3><p>Diagnóstico y acompañamiento del tratamiento.</p></div>
+</div></div></section>
+
+<section aria-labelledby="t-urg" style="padding-top:0"><div class="wrap">
+<div class="urg" id="urgencias">
+<div><h2 id="t-urg">Urgencias veterinarias 24 horas</h2><p>Si tu mascota ha sufrido un accidente, ha ingerido algo tóxico o no respira bien, llámanos antes de venir: te atendemos de día y de noche, los 365 días del año.</p></div>
+<a class="btn" href="tel:+34600000000">Urgencias: 600 000 000</a>
+</div></div></section>
+
+<section class="alt" id="horarios" aria-labelledby="t-hor"><div class="wrap hgrid2">
+<div>
+<h2 id="t-hor">Horarios de atención</h2>
+<p class="lead">Consultas con cita previa. Urgencias siempre disponibles por teléfono.</p>
+<table>
+<tr><th scope="row">Lunes a viernes</th><td>9:30 – 14:00 · 16:30 – 20:30</td></tr>
+<tr><th scope="row">Sábados</th><td>10:00 – 14:00</td></tr>
+<tr><th scope="row">Domingos y festivos</th><td>Solo urgencias</td></tr>
+<tr><th scope="row">Urgencias</th><td>24 h · 365 días</td></tr>
+</table>
+</div>
+<div id="contacto">
+<h2>Contacto</h2>
+<p class="lead">Pide tu cita por teléfono, WhatsApp o ven a vernos.</p>
+<div class="contact-box">
+<p><b>Teléfono:</b> <a href="tel:+34600000000">600 000 000</a> (ejemplo)</p>
+<p><b>WhatsApp:</b> 600 000 000 (ejemplo)</p>
+<p><b>Email:</b> info@ejemplo.com</p>
+<p><b>Dirección:</b> Calle Ejemplo, 1 · [Tu ciudad]</p>
+<div class="ctas" style="margin-top:14px"><a class="btn" href="tel:+34600000000">Llamar ahora</a><a class="btn out" style="color:var(--green)" href="#contacto">Pedir cita online</a></div>
+<div class="map" role="img" aria-label="Espacio reservado para el mapa de Google Maps">Mapa de ubicación (Google Maps)</div>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">Clínica Veterinaria Huellitas es un nombre ficticio usado para este boceto · Datos de contacto de ejemplo · Aviso legal · Privacidad · Cookies</div></footer>
+<div class="mbar"><a href="tel:+34600000000" style="background:var(--coral)">Llamar</a><a href="#contacto" style="background:var(--green)">Pedir cita</a></div>
+</body></html>
