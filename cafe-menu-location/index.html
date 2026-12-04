@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corner Café | Menu, Hours & Location (Demo)</title>
+<meta name="description" content="Homepage mockup for a café: menu with prices and photos, opening hours and map. Demo for a proposal.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf6ef;--ink:#2b1d14;--coffee:#6f4326;--accent:#d9822b;--muted:#7a6a5d}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ink);color:#f3e6d6;font-size:12px;text-align:center;padding:6px 10px;letter-spacing:.02em}
+header{position:sticky;top:0;z-index:5;background:rgba(251,246,239,.93);backdrop-filter:blur(6px);border-bottom:1px solid #eadfcf}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Fraunces,serif;font-size:24px;font-weight:700;color:var(--coffee);text-decoration:none}
+nav ul{display:flex;gap:26px;list-style:none;font-weight:500}nav ul a{text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;color:#fff;
+background:radial-gradient(circle at 75% 35%,rgba(255,196,120,.55),transparent 40%),radial-gradient(circle at 20% 80%,rgba(120,60,20,.6),transparent 45%),linear-gradient(135deg,#3b2416,#8a5230 55%,#c98b4e)}
+.hero::after{content:"Hero image: your best food shot";position:absolute;right:20px;bottom:16px;font-size:12px;opacity:.7}
+.hero h1{font-family:Fraunces,serif;font-size:clamp(38px,6vw,68px);line-height:1.05;max-width:640px}
+.hero p{font-size:19px;max-width:520px;margin:18px 0 28px;opacity:.92}.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:18px;margin-top:30px;font-size:14px;opacity:.9;flex-wrap:wrap}
+section{padding:80px 0}.kicker{color:var(--accent);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+h2{font-family:Fraunces,serif;font-size:clamp(30px,4vw,42px);margin:6px 0 10px}
+.tabs{display:flex;gap:10px;margin:22px 0 30px;flex-wrap:wrap}.tabs span{padding:8px 16px;border-radius:999px;border:1px solid #d9c9b4;font-size:14px}.tabs span.on{background:var(--coffee);color:#fff;border-color:var(--coffee)}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.item{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(60,30,10,.07)}
+.ph{aspect-ratio:4/3;display:flex;align-items:flex-end;padding:10px}.ph span{background:rgba(0,0,0,.35);color:#fff;font-size:11px;padding:3px 8px;border-radius:6px}
+.it{padding:16px 18px 20px}.row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.it h3{font-size:18px}.it b{color:var(--coffee)}.it p{color:var(--muted);font-size:14px;margin-top:4px}
+.note{margin-top:22px;font-size:14px;color:var(--muted)}
+.visit{background:#f3e9dc}.grid2{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:stretch}
+table{width:100%;border-collapse:collapse;margin:16px 0 24px}td{padding:9px 0;border-bottom:1px dashed #d6c4ad}td:last-child{text-align:right;font-weight:600}
+.map{border-radius:16px;min-height:340px;position:relative;overflow:hidden;background:
+linear-gradient(90deg,transparent 48%,#fff 48% 52%,transparent 52%),linear-gradient(0deg,transparent 46%,#fff 46% 50%,transparent 50%),
+linear-gradient(30deg,transparent 60%,#f6efe4 60% 63%,transparent 63%),#dfe8d5}
+.pin{position:absolute;left:50%;top:45%;transform:translate(-50%,-100%);background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;font-weight:600;font-size:14px;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.map small{position:absolute;left:12px;bottom:10px;font-size:12px;color:#55624a}
+footer{background:var(--ink);color:#e9dccb;padding:30px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){.menu{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}nav ul{display:none}}
+@media(max-width:540px){.menu{grid-template-columns:1fr}section{padding:56px 0}.hero{min-height:70vh}}
+</style></head><body>
+<div class="demo">Demo / mockup for the proposal · sample name, prices and images</div>
+<header><nav class="wrap"><a class="logo" href="#">Corner Café</a><ul><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit us</a></li></ul><a class="btn" href="#visit">Get directions</a></nav></header>
+<main>
+<section class="hero"><div class="wrap"><p class="kicker" style="color:#ffd9a8">Coffee · Brunch · Bakes</p><h1>Fresh coffee and honest food, just around the corner</h1><p>See exactly what we serve today, check our opening hours and find us in one tap.</p><div class="cta"><a class="btn" href="#menu">View the menu</a><a class="btn ghost" href="#visit">Find us</a></div><div class="badges"><span>Open today 8:00 – 18:00</span><span>Dine in &amp; takeaway</span><span>Vegan options</span></div></div></section>
+<section id="menu"><div class="wrap"><p class="kicker">Our menu</p><h2>What we serve</h2><p style="color:var(--muted)">Every dish with its price and photo. Prices are easy to edit from the dashboard.</p>
+<div class="tabs"><span class="on">All</span><span>Coffee</span><span>Breakfast</span><span>Lunch</span><span>Bakery</span></div>
+<div class="menu"><article class="item"><div class="ph" style="background:linear-gradient(135deg,#8a5a3b,#d9b38c)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Flat White</h3><b>£3.40</b></div><p>Double ristretto, silky milk</p></div></article>
+<article class="item"><div class="ph" style="background:linear-gradient(135deg,#5d7a3a,#c8d98a)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Avocado Toast</h3><b>£8.90</b></div><p>Sourdough, chilli, lime, seeds</p></div></article>
+<article class="item"><div class="ph" style="background:linear-gradient(135deg,#7a2f4a,#e6a3b8)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Berry Granola Bowl</h3><b>£7.50</b></div><p>Greek yoghurt, honey, berries</p></div></article>
+<article class="item"><div class="ph" style="background:linear-gradient(135deg,#b7792f,#f2cf8d)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Croissant</h3><b>£2.80</b></div><p>Butter, baked every morning</p></div></article>
+<article class="item"><div class="ph" style="background:linear-gradient(135deg,#6b4a2b,#e0b27a)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Chicken Panini</h3><b>£9.20</b></div><p>Pesto, mozzarella, rocket</p></div></article>
+<article class="item"><div class="ph" style="background:linear-gradient(135deg,#4f6b2f,#b9d48a)"><span>Your photo</span></div><div class="it"><div class="row"><h3>Matcha Latte</h3><b>£4.20</b></div><p>Ceremonial matcha, oat milk</p></div></article></div>
+<p class="note">Ready to add online ordering or table reservations later, without a redesign.</p></div></section>
+<section id="visit" class="visit"><div class="wrap grid2"><div><p class="kicker">Visit us</p><h2>Opening hours &amp; location</h2><p>12 Example Street, Your Town</p>
+<table><tr><td>Monday – Friday</td><td>8:00 – 18:00</td></tr><tr><td>Saturday</td><td>9:00 – 17:00</td></tr><tr><td>Sunday</td><td>9:00 – 15:00</td></tr></table>
+<a class="btn" href="#">Open in Google Maps</a></div>
+<div class="map" role="img" aria-label="Map placeholder"><span class="pin">Corner Café</span><small>Embedded Google Map goes here</small></div></div></section>
+</main>
+<footer><div class="wrap"><span>© Corner Café · sample content</span><span>Fast on mobile · SEO-ready · Easy to update</span></div></footer>
+</body></html>
