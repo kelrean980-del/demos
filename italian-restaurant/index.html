@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trattoria Esempio – Italienisches Restaurant (Demo)</title>
+<meta name="description" content="Homepage mockup for a family-run Italian restaurant: reservations, vouchers, menu, beer garden.">
+<meta name="robots" content="noindex">
+<style>
+:root{--red:#6E141C;--red2:#8d1f29;--cream:#FAF7F2;--ink:#2b2b2b;--muted:#6b6460;--line:#e8e0d6;--gold:#b8894a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.demo-tag{position:fixed;bottom:10px;left:10px;z-index:99;background:rgba(43,43,43,.75);color:#fff;font-size:11px;padding:4px 10px;border-radius:20px}
+.notice{background:var(--gold);color:#fff;text-align:center;font-size:14px;padding:8px 16px}
+.facts{background:var(--red);color:#f6e9e3;font-size:13.5px}
+.facts .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:center;padding-top:7px;padding-bottom:7px}
+.facts a{text-decoration:none;font-weight:600;color:#fff}
+header{position:sticky;top:0;z-index:50;background:rgba(250,247,242,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{font-family:Georgia,serif;font-size:24px;color:var(--red);text-decoration:none;letter-spacing:.5px}
+.logo small{display:block;font-family:inherit;font-size:10px;letter-spacing:3px;color:var(--muted);text-transform:uppercase;margin-top:-4px}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:15px}
+nav a:hover{color:var(--red)}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font:600 15px/1 inherit;font-family:inherit;padding:14px 24px;border-radius:4px;transition:.2s}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red2)}
+.btn-out{background:transparent;color:#fff;border:2px solid #fff}.btn-out:hover{background:#fff;color:var(--red)}
+.burger{display:none;background:none;border:0;font-size:28px;color:var(--red);cursor:pointer}
+.hero{position:relative;min-height:calc(100vh - 140px);display:flex;align-items:center;color:#fff;
+background:linear-gradient(100deg,rgba(40,10,12,.85) 0%,rgba(40,10,12,.55) 55%,rgba(40,10,12,.25)),
+radial-gradient(circle at 75% 40%,#c98b4f 0,#8a3b22 30%,#3d1512 70%)}
+.hero .wrap{padding-top:60px;padding-bottom:60px}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:12px;color:#f0d3b0}
+.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.1;margin:14px 0 16px;max-width:640px}
+.hero p{max-width:520px;font-size:18px;opacity:.92}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.cta .btn{padding:18px 30px;font-size:17px}
+section{padding:80px 0}
+.title{text-align:center;margin-bottom:40px}
+.title h2{font-size:clamp(28px,4vw,40px);color:var(--red)}
+.title p{color:var(--muted)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:30px}
+.tab{background:#fff;border:1px solid var(--line);padding:10px 20px;border-radius:30px;cursor:pointer;font:inherit;font-size:15px}
+.tab.active{background:var(--red);color:#fff;border-color:var(--red)}
+.menu-list{display:none;max-width:760px;margin:0 auto}
+.menu-list.active{display:block}
+.item{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item h3{font-size:19px}.item p{font-size:14px;color:var(--muted)}
+.price{font-family:Georgia,serif;color:var(--red);font-size:19px;white-space:nowrap}
+.highlights{background:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--cream);border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.ph{height:200px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.ph1{background:linear-gradient(135deg,#4c6b3c,#9bb07a)}.ph2{background:linear-gradient(135deg,#1f3d5a,#6d9bc3)}.ph3{background:linear-gradient(135deg,#6E141C,#c9805a)}
+.card div.c{padding:20px}.card h3{font-size:22px;color:var(--red);margin-bottom:6px}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.map{height:300px;border-radius:6px;background:repeating-linear-gradient(45deg,#ece4d8 0 12px,#f4eee5 12px 24px);display:flex;align-items:center;justify-content:center;color:var(--muted);border:1px solid var(--line)}
+.contact dl{display:grid;grid-template-columns:130px 1fr;gap:10px;margin:20px 0}
+.contact dt{font-weight:600}
+footer{background:#2b2b2b;color:#cfc8c0;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:#fff;cursor:pointer}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.open{display:flex}
+.box{background:#fff;max-width:560px;width:100%;border-radius:8px;padding:30px;position:relative;max-height:90vh;overflow:auto}
+.box h3{color:var(--red);font-size:24px;margin-bottom:10px}
+.close{position:absolute;top:10px;right:14px;background:none;border:0;font-size:26px;cursor:pointer}
+.embed{margin-top:16px;height:260px;border:2px dashed var(--line);border-radius:6px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);font-size:14px;padding:20px}
+@media(max-width:860px){
+ nav ul{display:none;position:absolute;top:70px;left:0;right:0;background:var(--cream);flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}
+ .burger{display:block}
+ .grid{grid-template-columns:1fr}
+ .contact .wrap{grid-template-columns:1fr}
+ .cta .btn{flex:1;text-align:center;padding:16px 14px}
+ section{padding:60px 0}
+}
+</style></head><body>
+<div class="notice" id="notice">Weihnachtszeit: Am 24.12. ab 17 Uhr geschlossen – Gutscheine jetzt online erhältlich</div>
+<div class="facts"><div class="wrap">
+<span>Di–So 11:30–14:30 · 17:30–22:30</span><span>Musterstraße 12, 00000 Musterstadt</span><a href="tel:+490000000000">☎ 0000 000000</a></div></div>
+<header><div class="wrap">
+<a class="logo" href="#">Trattoria Esempio<small>Cucina di famiglia</small></a>
+<nav><button class="burger" aria-label="Menü" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+<ul id="nav"><li><a href="#speisekarte">Speisekarte</a></li><li><a href="#highlights">Biergarten</a></li><li><a href="#highlights">Pizza-Schiff</a></li><li><a href="#kontakt">Kontakt</a></li>
+<li><button class="btn btn-red" data-open="reservieren">Tisch reservieren</button></li></ul></nav>
+</div></header>
+<section class="hero"><div class="wrap">
+<span class="eyebrow">Familiengeführt seit Generationen</span>
+<h1>Echte italienische Küche, mit Liebe gemacht</h1>
+<p>Holzofenpizza, hausgemachte Pasta und ein ruhiger Biergarten – mitten in der Stadt.</p>
+<div class="cta"><button class="btn btn-red" data-open="reservieren">Tisch reservieren</button><button class="btn btn-out" data-open="gutschein">Gutschein kaufen</button></div>
+</div></section>
+<section id="speisekarte"><div class="wrap">
+<div class="title"><h2>Speisekarte</h2><p>Beispielgerichte – die echte Karte lässt sich im Code leicht pflegen</p></div>
+<div class="tabs" id="tabs"></div><div id="lists"></div>
+</div></section>
+<section class="highlights" id="highlights"><div class="wrap">
+<div class="title"><h2>Bei uns erleben</h2></div>
+<div class="grid">
+<div class="card"><div class="ph ph1">Foto Biergarten</div><div class="c"><h3>Biergarten</h3><p>Im Sommer unter Kastanien sitzen, mit Pizza aus dem Holzofen.</p></div></div>
+<div class="card"><div class="ph ph2">Foto Pizza-Schiff</div><div class="c"><h3>Pizza-Schiff</h3><p>Unser mobiles Event-Angebot für Feiern, Firmenfeste und Hochzeiten.</p></div></div>
+<div class="card"><div class="ph ph3">Foto Familie</div><div class="c"><h3>Über uns</h3><p>Eine italienische Familie, eine Küche, viele Stammgäste.</p></div></div>
+</div></div></section>
+<section class="contact" id="kontakt"><div class="wrap">
+<div><h2 class="serif" style="color:var(--red);font-size:36px">Kontakt &amp; Anfahrt</h2>
+<dl><dt>Adresse</dt><dd>Musterstraße 12, 00000 Musterstadt</dd><dt>Telefon</dt><dd><a href="tel:+490000000000">0000 000000</a></dd><dt>Öffnungszeiten</dt><dd>Di–So 11:30–14:30 und 17:30–22:30<br>Montag Ruhetag</dd></dl>
+<button class="btn btn-red" data-open="reservieren">Tisch reservieren</button></div>
+<div class="map">Karte (z. B. statisches Bild, DSGVO-konform)</div>
+</div></section>
+<footer><div class="wrap"><span>© Trattoria Esempio</span><span><a data-open="impressum">Impressum</a> · <a data-open="datenschutz">Datenschutz</a></span></div></footer>
+<div class="modal" id="modal"><div class="box"><button class="close" aria-label="Schließen">×</button><h3 id="mt"></h3><div id="mb"></div></div></div>
+<div class="demo-tag">Demo / mockup for the proposal</div>
+<script>
+const menu={Antipasti:[["Bruschetta classica","Tomaten, Basilikum, Knoblauch","6,90 €"],["Vitello tonnato","Kalbfleisch, Thunfischsauce, Kapern","12,50 €"]],Pizza:[["Margherita","Tomaten, Fior di Latte, Basilikum","9,50 €"],["Diavola","Scharfe Salami, Chili","11,90 €"],["Quattro Formaggi","Vier Käsesorten","12,50 €"]],Pasta:[["Spaghetti Carbonara","Guanciale, Ei, Pecorino","12,90 €"],["Tagliatelle al ragù","Hausgemachte Pasta, Rinderragout","13,90 €"]],Salate:[["Insalata mista","Gemischter Salat, Hausdressing","7,50 €"]],Dolci:[["Tiramisù della casa","Nach Familienrezept","6,50 €"]]};
+const tabs=document.getElementById('tabs'),lists=document.getElementById('lists');
+Object.keys(menu).forEach((k,i)=>{const b=document.createElement('button');b.className='tab'+(i?'':' active');b.textContent=k;b.onclick=()=>{document.querySelectorAll('.tab,.menu-list').forEach(e=>e.classList.remove('active'));b.classList.add('active');document.getElementById('m'+i).classList.add('active')};tabs.appendChild(b);
+const d=document.createElement('div');d.className='menu-list'+(i?'':' active');d.id='m'+i;d.innerHTML=menu[k].map(x=>'<div class="item"><div><h3>'+x[0]+'</h3><p>'+x[1]+'</p></div><span class="price">'+x[2]+'</span></div>').join('');lists.appendChild(d)});
+const txt={reservieren:["Tisch reservieren",'<p>Hier wird das bestehende Gastronovi-Reservierungs-Widget eingebunden.</p><div class="embed">[ Gastronovi Reservierungs-Embed ]</div>'],gutschein:["Gutschein kaufen",'<p>Hier wird das bestehende Gastronovi-Gutschein-Widget eingebunden.</p><div class="embed">[ Gastronovi Gutschein-Embed ]</div>'],impressum:["Impressum","<p>Platz für das Impressum (Texte vom Restaurant).</p>"],datenschutz:["Datenschutz","<p>Platz für die Datenschutzerklärung. Schriften lokal gehostet, keine externen Tracker.</p>"]};
+const modal=document.getElementById('modal');
+document.querySelectorAll('[data-open]').forEach(el=>el.addEventListener('click',()=>{const t=txt[el.dataset.open];document.getElementById('mt').textContent=t[0];document.getElementById('mb').innerHTML=t[1];modal.classList.add('open');document.getElementById('nav').classList.remove('open')}));
+modal.addEventListener('click',e=>{if(e.target===modal||e.target.classList.contains('close'))modal.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')modal.classList.remove('open')});
+<\/script></body></html>
