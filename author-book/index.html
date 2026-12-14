@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jane Author — The Quiet Shore | Author Website Demo</title>
+<meta name="description" content="Demo author website: biography, book summary, reviews, contact form and social links for the fictitious author Jane Author.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f2328;--muted:#5d6670;--bg:#fbf9f6;--paper:#fff;--accent:#2f5d62;--accent2:#c9a66b;--line:#e7e2da}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;background:rgba(251,249,246,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:600;text-decoration:none}
+.menu{display:flex;gap:28px;list-style:none}
+.menu a{text-decoration:none;font-size:.92rem;color:var(--muted);transition:color .2s}
+.menu a:hover{color:var(--accent)}
+.toggle{display:none;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--ink)}
+section{padding:96px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--accent);font-weight:600;margin-bottom:14px}
+h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:22px}
+.hero{padding:80px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6vw,4.6rem);margin-bottom:18px}
+.hero h1 em{color:var(--accent);font-style:italic}
+.hero p.lead{color:var(--muted);font-size:1.12rem;max-width:34ch;margin-bottom:34px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:15px 32px;border-radius:999px;font-weight:600;font-size:.95rem;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#244a4e;transform:translateY(-2px)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--line);margin-left:10px}
+.btn.ghost:hover{background:var(--paper)}
+.cover-wrap{display:flex;justify-content:center;perspective:1200px}
+.cover{width:min(300px,70vw);aspect-ratio:2/3;border-radius:4px 10px 10px 4px;background:linear-gradient(180deg,#2f5d62 0%,#3f7a7f 45%,#c9a66b 46%,#e8d6b3 70%,#f4ead8 100%);box-shadow:-8px 0 0 #234649 inset,0 30px 60px rgba(31,35,40,.25);transform:rotateY(-12deg);position:relative;color:#fff;padding:34px 26px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s}
+.cover:hover{transform:rotateY(0)}
+.cover .t{font-family:"Cormorant Garamond",serif;font-size:2.3rem;line-height:1;font-weight:600}
+.cover .sun{position:absolute;top:38%;right:34px;width:46px;height:46px;border-radius:50%;background:#f4ead8;opacity:.9}
+.cover .a{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:#2f5d62;font-weight:600}
+.bio .wrap{display:grid;grid-template-columns:260px 1fr;gap:64px;align-items:center}
+.portrait{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#d9cbb4 0 22%,transparent 23%),radial-gradient(ellipse at 50% 95%,#d9cbb4 0 42%,transparent 43%),#efe8dc;border:8px solid var(--paper);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.bio p{color:var(--muted);margin-bottom:16px;max-width:60ch}
+.book{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.book .wrap{max-width:820px;text-align:center}
+.book p{color:var(--muted);margin:0 auto 18px;max-width:62ch}
+.facts{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:34px 0;font-size:.9rem}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.6rem;color:var(--ink)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:40px}
+.review{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px}
+.stars{color:var(--accent2);letter-spacing:3px;margin-bottom:12px}
+.review blockquote{font-family:"Cormorant Garamond",serif;font-size:1.3rem;font-style:italic;line-height:1.4;margin-bottom:16px}
+.review cite{font-style:normal;font-size:.85rem;color:var(--muted)}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.contact p{color:var(--muted)}
+form{display:grid;gap:16px}
+label{font-size:.85rem;font-weight:500}
+input,textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:10px;font:inherit;background:var(--paper);margin-top:6px}
+input:focus,textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+.social{display:flex;gap:12px;margin-top:28px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;text-decoration:none;font-size:.8rem;font-weight:600;transition:all .2s}
+.social a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.note{font-size:.85rem;color:var(--accent);min-height:1.2em}
+footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;font-size:.85rem;color:var(--muted)}
+.badge{position:fixed;bottom:14px;right:14px;background:var(--ink);color:#fff;font-size:.72rem;padding:7px 13px;border-radius:999px;opacity:.82;z-index:20}
+@media (max-width:860px){
+ section{padding:72px 0}
+ .hero .wrap,.bio .wrap,.contact .wrap{grid-template-columns:1fr;gap:44px}
+ .hero{text-align:center}.hero p.lead{margin:0 auto 30px}
+ .bio .portrait{width:200px;margin:0 auto}
+ .reviews{grid-template-columns:1fr}
+ .toggle{display:block}
+ .menu{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
+ .menu.open{display:flex}.menu a{display:block;padding:14px 24px}
+}
+@media (max-width:420px){.btn.ghost{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+ <a href="#top" class="logo">Jane Author</a>
+ <button class="toggle" aria-label="Open menu" onclick="document.querySelector('.menu').classList.toggle('open')">&#9776;</button>
+ <ul class="menu" onclick="this.classList.remove('open')">
+  <li><a href="#about">About</a></li><li><a href="#book">The Book</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li>
+ </ul>
+</nav></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+ <div>
+  <div class="eyebrow">New novel · Out now</div>
+  <h1>The <em>Quiet</em> Shore</h1>
+  <p class="lead">A tender, haunting story about a lighthouse, a lost letter and the summer that changed everything.</p>
+  <a href="#book" class="btn">Get the book</a><a href="#about" class="btn ghost">Meet the author</a>
+ </div>
+ <div class="cover-wrap"><div class="cover" role="img" aria-label="Book cover: The Quiet Shore by Jane Author"><span class="t">The<br>Quiet<br>Shore</span><span class="sun"></span><span class="a">Jane Author</span></div></div>
+</div></section>
+
+<section class="bio" id="about"><div class="wrap">
+ <div class="portrait" role="img" aria-label="Author portrait placeholder"></div>
+ <div>
+  <div class="eyebrow">About the author</div>
+  <h2>Hello, I'm Jane.</h2>
+  <p>Jane Author is a fictional novelist created for this demo. She writes quiet, character-driven fiction about small coastal towns, family secrets and second chances.</p>
+  <p>Before writing full-time she worked as a librarian and a sailing instructor. She lives by the sea with two cats, too many notebooks and a very old typewriter.</p>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+ <div class="eyebrow">The book</div>
+ <h2>About <em>The Quiet Shore</em></h2>
+ <p>When Ellie returns to the island where she spent her childhood summers, she finds the old lighthouse boarded up and a letter addressed to her mother, never opened, hidden behind a loose brick.</p>
+ <p>As storms roll in and the townspeople close ranks, Ellie must decide how much of the past she is willing to uncover — and what she is prepared to lose to find the truth.</p>
+ <div class="facts"><div><b>320</b>pages</div><div><b>Literary</b>fiction</div><div><b>2026</b>paperback · ebook</div></div>
+ <a href="#" class="btn">Get the book</a>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+ <div class="eyebrow" style="text-align:center">Reviews</div>
+ <h2 style="text-align:center">What readers say</h2>
+ <div class="reviews">
+  <div class="review"><div class="stars">★★★★★</div><blockquote>"A gentle, beautifully written story that stayed with me for days."</blockquote><cite>— Sample Reader, demo review</cite></div>
+  <div class="review"><div class="stars">★★★★★</div><blockquote>"Atmospheric and moving. I could almost hear the waves."</blockquote><cite>— Example Book Club, demo review</cite></div>
+  <div class="review"><div class="stars">★★★★☆</div><blockquote>"Quiet on the surface, powerful underneath. A lovely debut."</blockquote><cite>— Placeholder Magazine, demo review</cite></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact" style="background:var(--paper);border-top:1px solid var(--line)"><div class="wrap">
+ <div>
+  <div class="eyebrow">Contact</div>
+  <h2>Let's talk books</h2>
+  <p>For interviews, book clubs, events or just to say hello, send a message and I'll get back to you soon.</p>
+  <div class="social" aria-label="Social media links">
+   <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="X">X</a><a href="#" aria-label="Goodreads">GR</a>
+  </div>
+ </div>
+ <form action="#" onsubmit="event.preventDefault();document.querySelector('.note').textContent='Thanks! (Demo form – no message was sent.)';this.reset();">
+  <label>Name<input type="text" name="name" required></label>
+  <label>Email<input type="email" name="email" required></label>
+  <label>Message<textarea name="message" required></textarea></label>
+  <button class="btn" type="submit">Send message</button>
+  <p class="note" aria-live="polite"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Jane Author (fictitious) · Demo / mockup for the proposal — all names, reviews and content are placeholders.</div></footer>
+<div class="badge">Demo / mockup for the proposal</div>
+</body>
+</html>
