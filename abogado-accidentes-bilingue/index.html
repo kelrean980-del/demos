@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Abogado de accidentes de auto en Texas | Boceto</title>
+<meta name="description" content="Boceto de landing bilingüe (ES/EN) para un abogado de accidentes automovilísticos y seguros de auto.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2238;--gold:#b8924a;--light:#f4f1ec;--ink:#1f2933}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:auto;padding:0 22px}
+.demo{position:fixed;top:78px;right:0;z-index:99;background:var(--gold);color:#fff;font-size:12px;padding:5px 12px;border-radius:14px 0 0 14px}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Playfair Display';font-size:21px}.logo small{display:block;font:600 11px 'Source Sans 3';letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+nav{display:flex;align-items:center;gap:22px;font-weight:600;font-size:15px}
+.lang{display:flex;border:1px solid var(--gold);border-radius:20px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;padding:5px 12px;font:700 13px 'Source Sans 3';cursor:pointer}.lang button.on{background:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#fff;font-weight:700;padding:14px 26px;border-radius:4px}
+.wa{background:#25d366}
+.hero{background:linear-gradient(100deg,rgba(15,34,56,.95) 40%,rgba(15,34,56,.55)),url(https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1600&q=70) right center/cover;color:#fff;padding:100px 0}
+.hero .k{color:var(--gold);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+.hero h1{font-size:clamp(34px,5vw,56px);margin:14px 0 18px;max-width:700px}
+.hero p{font-size:19px;max-width:580px;opacity:.9;margin-bottom:28px}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.badges{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;font-size:15px;opacity:.9}.badges b{color:var(--gold);font-size:22px;display:block}
+section{padding:80px 0}.title{text-align:center;max-width:700px;margin:0 auto 46px}.title h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}.title p{color:#5b6672}
+.svc{background:var(--light)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.box{background:#fff;padding:28px;border-top:3px solid var(--gold);box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.box h3{font-size:20px;margin-bottom:8px}.box p{color:#5b6672}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:46px}
+.steps div{counter-increment:s;padding-left:58px;position:relative}.steps div:before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font:700 19px 'Playfair Display'}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.photo{aspect-ratio:4/5;background:linear-gradient(160deg,#d9d3c7,#b9b0a1);display:flex;align-items:flex-end;justify-content:center;color:#5d564b;font-size:14px;padding:20px;position:relative}
+.photo:after{content:"";position:absolute;inset:16px -16px -16px 16px;border:2px solid var(--gold);z-index:-1}
+.about h2{font-size:36px;margin-bottom:14px}.about p{margin-bottom:12px;color:#4a5560}
+.about ul{list-style:none;margin-top:16px}.about li{padding:6px 0 6px 26px;position:relative}.about li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:700}
+.contact{background:var(--navy);color:#fff}.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.contact h2{font-size:36px;margin-bottom:12px}.contact p{opacity:.85;margin-bottom:12px}
+form{background:#fff;color:var(--ink);padding:28px;border-radius:6px;display:grid;gap:12px}
+input,textarea{padding:13px;border:1px solid #cfd5dc;border-radius:4px;font:16px 'Source Sans 3';width:100%}
+form button{background:var(--gold);color:#fff;border:0;padding:14px;font:700 16px 'Source Sans 3';border-radius:4px;cursor:pointer}
+footer{background:#0a1828;color:#9fb0c2;padding:30px 0;font-size:14px}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:30}
+.float svg{width:30px;fill:#fff}
+@media(max-width:880px){nav a{display:none}.grid,.steps{grid-template-columns:1fr}.about .wrap,.contact .wrap{grid-template-columns:1fr}.photo{max-width:360px}}
+</style></head><body>
+<div class="demo">Demo / boceto para la propuesta</div>
+<header><div class="wrap"><div class="logo">Lic. Nombre Apellido<small data-es="Abogado · Texas" data-en="Attorney · Texas"></small></div>
+<nav><a href="#servicio" data-es="Servicio" data-en="Service"></a><a href="#sobre-mi" data-es="Sobre mí" data-en="About"></a><a href="#contacto" data-es="Contacto" data-en="Contact"></a>
+<div class="lang"><button class="on" data-l="es">ES</button><button data-l="en">EN</button></div></nav></div></header>
+<section class="hero"><div class="wrap">
+<div class="k" data-es="Accidentes de auto y seguros" data-en="Car accidents and auto insurance"></div>
+<h1 data-es="Tuvo un accidente de auto? Le ayudamos a defender sus derechos." data-en="Been in a car accident? We help you protect your rights."></h1>
+<p data-es="Asesoría legal clara y cercana en español e inglés para tratar con la aseguradora y obtener la compensación justa." data-en="Clear, personal legal advice in English and Spanish to deal with the insurance company and get fair compensation."></p>
+<div class="bt"><a class="btn" href="#contacto" data-es="Consulta gratuita" data-en="Free consultation"></a><a class="btn wa" href="https://wa.me/10000000000" data-es="Escribir por WhatsApp" data-en="Message on WhatsApp"></a></div>
+<div class="badges"><div><b>24/7</b><span data-es="Atención telefónica" data-en="Phone support"></span></div><div><b>ES / EN</b><span data-es="Atención bilingüe" data-en="Bilingual service"></span></div><div><b>$0</b><span data-es="Primera consulta" data-en="First consultation"></span></div></div>
+</div></section>
+<section id="servicio" class="svc"><div class="wrap">
+<div class="title"><h2 data-es="Un solo enfoque: accidentes automovilísticos" data-en="One focus: car accident cases"></h2><p data-es="Le acompañamos desde el primer día después del accidente hasta el cierre de su caso." data-en="We support you from the first day after the accident until your case is closed."></p></div>
+<div class="grid">
+<div class="box"><h3 data-es="Reclamos al seguro" data-en="Insurance claims"></h3><p data-es="Negociamos con la aseguradora para que no acepte una oferta por debajo de lo justo." data-en="We negotiate with the insurer so you do not accept less than you deserve."></p></div>
+<div class="box"><h3 data-es="Lesiones y gastos médicos" data-en="Injuries and medical bills"></h3><p data-es="Documentamos lesiones, tratamientos y gastos para respaldar su reclamación." data-en="We document injuries, treatment and costs to support your claim."></p></div>
+<div class="box"><h3 data-es="Daños al vehículo" data-en="Vehicle damage"></h3><p data-es="Reparación, pérdida total y auto de reemplazo: revisamos cada punto de su póliza." data-en="Repairs, total loss and rental car: we review every point of your policy."></p></div></div>
+<div class="steps">
+<div><h3 data-es="Cuéntenos su caso" data-en="Tell us what happened"></h3><p data-es="Llamada o WhatsApp, sin compromiso." data-en="Call or WhatsApp, no obligation."></p></div>
+<div><h3 data-es="Revisamos su póliza" data-en="We review your policy"></h3><p data-es="Le explicamos sus opciones en lenguaje claro." data-en="We explain your options in plain language."></p></div>
+<div><h3 data-es="Defendemos su reclamo" data-en="We fight for your claim"></h3><p data-es="Nos encargamos de la aseguradora por usted." data-en="We handle the insurance company for you."></p></div></div>
+</div></section>
+<section id="sobre-mi" class="about"><div class="wrap"><div class="photo" data-es="Foto profesional del abogado" data-en="Attorney professional photo"></div>
+<div><h2 data-es="Sobre el abogado" data-en="About the attorney"></h2>
+<p data-es="Texto de ejemplo: abogado independiente con años de experiencia ayudando a familias hispanas en Texas tras un accidente de tránsito." data-en="Sample text: independent attorney with years of experience helping Hispanic families in Texas after a traffic accident."></p>
+<p data-es="Trato directo, sin intermediarios: usted habla siempre con su abogado." data-en="Direct contact, no middlemen: you always speak with your attorney."></p>
+<ul><li data-es="Licenciado para ejercer en Texas" data-en="Licensed to practice in Texas"></li><li data-es="Atención en español e inglés" data-en="Service in Spanish and English"></li><li data-es="Respuesta en menos de 24 horas" data-en="Reply in under 24 hours"></li></ul></div></div></section>
+<section id="contacto" class="contact"><div class="wrap"><div>
+<h2 data-es="Solicite su consulta gratuita" data-en="Request your free consultation"></h2>
+<p data-es="Déjenos sus datos y le llamamos hoy mismo. También puede escribirnos por WhatsApp." data-en="Leave your details and we will call you today. You can also message us on WhatsApp."></p>
+<p>Tel: (000) 000-0000<br>Email: contacto@example.com<br>Houston, Texas</p>
+<a class="btn wa" href="https://wa.me/10000000000" data-es="Abrir WhatsApp" data-en="Open WhatsApp"></a></div>
+<form onsubmit="event.preventDefault();this.innerHTML='<h3>OK</h3><p>(formulario de demo / demo form)</p>'">
+<input data-ph-es="Nombre completo" data-ph-en="Full name" required><input type="tel" data-ph-es="Teléfono" data-ph-en="Phone" required><input type="email" data-ph-es="Email" data-ph-en="Email">
+<textarea rows="4" data-ph-es="Cuéntenos brevemente qué pasó" data-ph-en="Briefly tell us what happened"></textarea><button data-es="Enviar" data-en="Send"></button></form></div></section>
+<footer><div class="wrap"><span>© 2026 Lic. Nombre Apellido (placeholder)</span><span data-es="La información de este sitio no constituye asesoría legal." data-en="The information on this site is not legal advice."></span></div></footer>
+<a class="float" href="https://wa.me/10000000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<script>
+function L(l){document.documentElement.lang=l;document.querySelectorAll('[data-'+l+']').forEach(e=>e.textContent=e.dataset[l]);document.querySelectorAll('[data-ph-'+l+']').forEach(e=>e.placeholder=e.getAttribute('data-ph-'+l));document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l==l));document.title=l=='es'?'Abogado de accidentes de auto en Texas | Boceto':'Car Accident Attorney in Texas | Mockup'}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>L(b.dataset.l));L('es');
+</script>
+</body></html>
