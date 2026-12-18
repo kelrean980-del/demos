@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alder &amp; Stone — Luxury Residential Architecture &amp; Build (Demo Mockup)</title>
+  <meta name="description" content="Editorial homepage mockup for a luxury residential construction and architecture portfolio.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-alt: #ece8df;
+      --ink: #181816;
+      --ink-muted: #5c5952;
+      --accent: #947449;
+      --accent-dark: #755934;
+      --line: rgba(24, 24, 22, 0.12);
+      --serif: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1180px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .demo-bar {
+      background: var(--ink);
+      color: #e9e4da;
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.55rem 1rem;
+    }
+    .demo-bar span { color: #d1b284; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 244, 239, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 1.1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+    }
+    .brand-sub {
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+    }
+    nav a {
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+    nav a:hover { color: var(--ink); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.45rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--bg);
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+    .btn:hover {
+      background: var(--accent-dark);
+      border-color: var(--accent-dark);
+      color: #fff;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+    }
+    .btn-outline:hover {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 4rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+    .eyebrow {
+      font-size: 0.74rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+    .hero h1 {
+      font-size: clamp(2.5rem, 4.6vw, 4.1rem);
+      margin-bottom: 1.35rem;
+    }
+    .hero p.lead {
+      font-size: 1.02rem;
+      color: var(--ink-muted);
+      max-width: 50ch;
+      margin-bottom: 2rem;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.75rem;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--line);
+    }
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 500;
+      line-height: 1;
+      margin-bottom: 0.3rem;
+    }
+    .stat-label {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+    .hero-media {
+      position: relative;
+      background: #2b2926;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .hero-caption {
+      position: absolute;
+      left: 1.25rem;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      background: rgba(24, 24, 22, 0.82);
+      backdrop-filter: blur(6px);
+      color: #f6f4ef;
+      padding: 0.9rem 1.1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-size: 0.8rem;
+    }
+    .hero-caption strong {
+      font-family: var(--serif);
+      font-size: 1.1rem;
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section.block {
+      padding: 5.5rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 2rem;
+      margin-bottom: 2.75rem;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      font-size: clamp(2rem, 3.2vw, 2.9rem);
+      max-width: 18ch;
+    }
+    .section-head p {
+      color: var(--ink-muted);
+      max-width: 46ch;
+      font-size: 0.95rem;
+    }
+
+    /* Filters */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.25rem;
+    }
+    .filter-btn {
+      padding: 0.5rem 1.05rem;
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    /* Portfolio cards */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(24, 24, 22, 0.07);
+    }
+    .project-card.hidden { display: none; }
+    .project-img {
+      aspect-ratio: 4 / 3;
+      background: #d8d2c6;
+      overflow: hidden;
+    }
+    .project-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .project-card:hover .project-img img {
+      transform: scale(1.03);
+    }
+    .project-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .project-meta {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-dark);
+      margin-bottom: 0.45rem;
+    }
+    .project-body h3 {
+      font-size: 1.65rem;
+      margin-bottom: 0.7rem;
+    }
+    .project-story {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      margin-bottom: 1.25rem;
+      flex: 1;
+    }
+    .project-specs {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+    }
+
+    /* Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+    }
+    .step-card {
+      padding: 1.75rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+    .step-num {
+      font-family: var(--serif);
+      font-size: 1.85rem;
+      color: var(--accent);
+      margin-bottom: 0.9rem;
+    }
+    .step-card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.6rem;
+    }
+    .step-card p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Craftsmanship */
+    .craft-section {
+      background: var(--surface-alt);
+    }
+    .craft-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+    .craft-img {
+      aspect-ratio: 5 / 4;
+      background: #2f2c28;
+      overflow: hidden;
+    }
+    .craft-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .craft-list {
+      margin-top: 1.75rem;
+      display: grid;
+      gap: 1.15rem;
+    }
+    .craft-item {
+      padding-left: 1.15rem;
+      border-left: 2px solid var(--accent);
+    }
+    .craft-item h4 {
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+    .craft-item p {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+    }
+
+    /* Consultation CTA */
+    .cta-box {
+      background: var(--ink);
+      color: var(--bg);
+      padding: 3.5rem;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .cta-box h2 {
+      color: var(--bg);
+      font-size: clamp(2rem, 3vw, 2.7rem);
+      margin-bottom: 0.8rem;
+    }
+    .cta-box p {
+      color: #c8c3b9;
+      font-size: 0.94rem;
+    }
+    .cta-form {
+      display: grid;
+      gap: 0.85rem;
+    }
+    .cta-form input,
+    .cta-form textarea {
+      width: 100%;
+      padding: 0.82rem 0.95rem;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+    }
+    .cta-form input::placeholder,
+    .cta-form textarea::placeholder { color: #aba599; }
+    .cta-form button {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .cta-form button:hover {
+      background: #b08b58;
+      border-color: #b08b58;
+    }
+
+    footer {
+      padding: 2.2rem 0;
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .craft-grid,
+      .cta-box { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-media { aspect-ratio: 16 / 11; }
+    }
+    @media (max-width: 640px) {
+      nav { display: none; }
+      .projects-grid,
+      .process-grid { grid-template-columns: 1fr; }
+      .hero { padding: 3rem 0; }
+      section.block { padding: 3.75rem 0; }
+      .cta-box { padding: 2rem 1.5rem; }
+      .hero-stats { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">
+    Demo / boceto para la propuesta &middot; <span>Homepage Mockup &mdash; Generic Luxury Residential Brand</span>
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-name">Alder &amp; Stone</span>
+        <span class="brand-sub">Residential Architecture &amp; Build</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#residences">Residences</a>
+        <a href="#process">Process</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#contact" class="btn">Private Inquiry</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Bespoke Residential Construction</p>
+          <h1>Residences shaped by light, natural stone, and quiet craft.</h1>
+          <p class="lead">
+            We design and build custom luxury homes where architectural clarity meets enduring craftsmanship.
+            Every residence is delivered by a dedicated studio of architects, site engineers, and master builders.
+          </p>
+          <div class="hero-actions">
+            <a href="#residences" class="btn">Explore Completed Homes</a>
+            <a href="#process" class="btn btn-outline">Our Design Process</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">34</div>
+              <div class="stat-label">Completed Luxury Homes</div>
+            </div>
+            <div>
+              <div class="stat-num">15+</div>
+              <div class="stat-label">Years of Residential Craft</div>
+            </div>
+            <div>
+              <div class="stat-num">100%</div>
+              <div class="stat-label">In-House Site Supervision</div>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+            alt="Contemporary luxury residence with stone facade and warm interior lighting"
+            loading="eager"
+          >
+          <figcaption class="hero-caption">
+            <div>
+              <strong>The Courtyard House</strong><br>
+              <span>Limestone, Teak &amp; Open Pavilion Living</span>
+            </div>
+            <span>6,400 sq ft</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="residences" class="block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Selected Portfolio</p>
+            <h2>Completed Homes &amp; Project Stories</h2>
+          </div>
+          <p>
+            Each home begins with the site, the climate, and the way a family lives. Explore selected builds paired with the architectural vision and final outcome.
+          </p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filter projects by typology">
+          <button class="filter-btn active" data-filter="all">All Residences</button>
+          <button class="filter-btn" data-filter="courtyard">Courtyard Homes</button>
+          <button class="filter-btn" data-filter="villa">Modern Villas</button>
+          <button class="filter-btn" data-filter="estate">Private Estates</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card" data-category="courtyard">
+            <div class="project-img">
+              <img
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=80"
+                alt="Modern courtyard residence with landscaped garden and glass facade"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Courtyard Home &middot; Completed 2026</div>
+              <h3>The Veranda Residence</h3>
+              <p class="project-story">
+                <strong>Vision &amp; Outcome:</strong> Designed around a shaded central garden to bring cross-ventilation and daylight into every room. Honed Kota stone floors and custom teak screens created a calm sanctuary inside a dense urban plot.
+              </p>
+              <div class="project-specs">
+                <span>5,800 sq ft</span>
+                <span>14 Months Build</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="villa">
+            <div class="project-img">
+              <img
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80"
+                alt="Minimalist architectural villa interior opening onto a terrace"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Modern Villa &middot; Completed 2025</div>
+              <h3>Villa Solis</h3>
+              <p class="project-story">
+                <strong>Vision &amp; Outcome:</strong> The homeowners wanted gallery-like proportions without losing warmth. Cantilevered concrete slabs, lime-washed walls, and bronze joinery frame uninterrupted views across the pool terrace.
+              </p>
+              <div class="project-specs">
+                <span>7,200 sq ft</span>
+                <span>16 Months Build</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="estate">
+            <div class="project-img">
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                alt="Luxury evening estate exterior with architectural lighting and reflecting pool"
+                loading="lazy"
+              >
+            </div>
+            <div class="project-body">
+              <div class="project-meta">Private Estate &middot; Completed 2025</div>
+              <h3>Ridgeview Pavilion</h3>
+              <p class="project-story">
+                <strong>Vision &amp; Outcome:</strong> Built for multi-generational living, the estate separates quiet private suites from a double-height entertaining pavilion. Acoustic engineering and custom millwork deliver hotel-grade comfort.
+              </p>
+              <div class="project-specs">
+                <span>9,100 sq ft</span>
+                <span>18 Months Build</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How We Build</p>
+            <h2>Architecture &amp; Delivery Process</h2>
+          </div>
+          <p>
+            A transparent four-stage workflow that protects architectural intent, structural integrity, and delivery schedules from day one.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Site &amp; Vision Study</h3>
+            <p>Orientation, sun path, privacy, and lifestyle requirements translated into a clear architectural brief and budget framework.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Architectural Design</h3>
+            <p>Spatial massing, 3D visualisations, and detailed structural drawings refined collaboratively before ground is broken.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Material Curation</h3>
+            <p>Hand-selected natural stone, seasoned timber, architectural glazing, and bespoke metalwork sourced for longevity.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h3>Precision Build</h3>
+            <p>Dedicated project engineers oversee every milestone, quality inspection, and finish through turnkey handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="block craft-section">
+      <div class="container craft-grid">
+        <div class="craft-img">
+          <img
+            src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1000&q=80"
+            alt="Refined residential interior showcasing natural timber, stone, and architectural detailing"
+            loading="lazy"
+          >
+        </div>
+        <div>
+          <p class="eyebrow">Materials &amp; Team Expertise</p>
+          <h2>Built for decades, finished to the millimetre.</h2>
+          <p style="color: var(--ink-muted); margin-top: 0.9rem;">
+            True luxury is visible in the details that age gracefully: crisp shadow gaps, natural stone veining, solid timber doors, and silent mechanical systems.
+          </p>
+          <div class="craft-list">
+            <div class="craft-item">
+              <h4>Honest, Enduring Materials</h4>
+              <p>Quarried limestone, architectural concrete, kiln-dried hardwood, and low-iron glazing selected for climate resilience.</p>
+            </div>
+            <div class="craft-item">
+              <h4>Specialist Craft Guilds</h4>
+              <p>Long-standing partnerships with master stonemasons, custom millworkers, and lighting designers.</p>
+            </div>
+            <div class="craft-item">
+              <h4>Single-Point Accountability</h4>
+              <p>Architects, structural consultants, and site supervisors work under one schedule with weekly visual progress reports.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="block" style="border-bottom: none;">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="eyebrow" style="color: #d1b284;">Start a Conversation</p>
+            <h2>Planning a custom residence?</h2>
+            <p>
+              Share your plot location, approximate area, and timeline. Our principal architect will respond within two business days to arrange a private consultation.
+            </p>
+          </div>
+          <form class="cta-form" onsubmit="event.preventDefault(); alert('Demo form — ready to connect to your email or CRM.');">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea rows="3" placeholder="Tell us about your site or project vision"></textarea>
+            <button type="submit" class="btn">Request Private Consultation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>Alder &amp; Stone Residential &mdash; Proposal Homepage Mockup</span>
+      <span>Demo / boceto para la propuesta &middot; Placeholder photography &amp; generic copy</span>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          card.classList.toggle('hidden', filter !== 'all' && card.dataset.category !== filter);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
